@@ -4,7 +4,7 @@ Public test-release files for the Kotori lightweight chat client. Source code is
 
 ## New Manus environment — refreshed preview build
 
-**Kotori 1.0.3 preview** is built for the new API origin and refreshed with the production dependency security updates. Download the Android or Windows build from the [GitHub Release](https://github.com/aodayo1135/kotori-downloads/releases/tag/v1.0.3-preview). The release includes `SHA256SUMS.txt`.
+**Kotori 1.0.4 preview** is built for the new API origin and refreshed with the production dependency security updates. Download the Android or Windows build from the [GitHub Release](https://github.com/aodayo1135/kotori-downloads/releases/tag/v1.0.4-preview). The release includes `SHA256SUMS.txt`.
 
 - Android: test APK signed with the standard Android Debug certificate. It is not a Google Play release. First install may require allowing APK installation from your browser or files app.
 - Windows: unsigned x64 EXE. Windows SmartScreen may show a warning. WebView2 is required and is normally present on Windows 11.
@@ -16,5 +16,5 @@ Public test-release files for the Kotori lightweight chat client. Source code is
 
 | File | Size | SHA-256 |
 |---|---:|---|
-| `Kotori-1.0.3-preview-windows-x64.exe` | 11,740,160 bytes | `57b3df8b82786d0f57bbbe3f1cf4e13d37361ff59d2b6881d533e93c250441af` |
-| `Kotori-1.0.3-preview-android-test.apk` | 77,336,834 bytes | `eaa096f3dacd40a8aa04fbfde5a02655a1abe1f410851a7a74a9068ac93fe2da` |
+| `Kotori-1.0.4-preview-windows-x64.exe` | 11,740,160 bytes | `bf68b9f6cd11897108bf140e4f3515fd449bde7f80d28490c579860d7e0aa16c` |
+| `Kotori-1.0.4-preview-android-test.apk` | 77,336,834 bytes | `46f2a4688cb7dcdf648953f3fd949a45efd8d2e68155181b65c816ae2acb08d9` |
