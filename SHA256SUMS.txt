@@ -1,2 +1,2 @@
-46f2a4688cb7dcdf648953f3fd949a45efd8d2e68155181b65c816ae2acb08d9  Kotori-1.0.4-preview-android-test.apk
-bf68b9f6cd11897108bf140e4f3515fd449bde7f80d28490c579860d7e0aa16c  Kotori-1.0.4-preview-windows-x64.exe
+bdb6274f30140241b11f3b021d342d5a94b21b26110dbbdbdded08eb541f1a38  Kotori-1.0.5-preview-android-test.apk
+3a0ae6216eb9ea0852be7e25e669f711f9f6c672faaccd2313029a882eb27359  Kotori-1.0.5-preview-windows-x64.exe
