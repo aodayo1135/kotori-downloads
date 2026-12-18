@@ -26,6 +26,6 @@ Automated validation passed: `pnpm check`, 67 Vitest tests (1 skipped), 57 Rust 
 
 - Physical-device testing on Android and Windows has not been performed; automated build and binary-integrity checks are not a substitute for device testing.
 - The Kotori website and chat interface are public by URL; the admin page uses a separate protected password. Private API protection remains enabled; only the four API/WebSocket gateway paths are public.
-- Client IP and country may remain `UNKNOWN` because the ingress does not provide a verified, non-spoofable source. IP, CIDR, and country block rules do not apply to unknown values.
+- Manus Support confirmed that WebDev does not publicly document guaranteed ingress-overwritten client-IP or country headers. Unless the exact headers and overwrite behavior are verified in the deployed container, forwarded values must not be trusted; IP and country can therefore remain `UNKNOWN`, and IP/CIDR/country block rules do not apply to unknown values.
 - No old accounts, access logs, or chat data were migrated. Production private Storage round-trip and real-device operation have not been verified.
 - Earlier Releases remain available in GitHub history. Older builds may point at a legacy API and are not recommended for this environment.
